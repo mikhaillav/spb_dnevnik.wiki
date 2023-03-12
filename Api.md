@@ -94,3 +94,19 @@ p_page - номер страницы
 ```
 {"data":{"items":[{"id":2136245549,"education_id":130096,"lesson_id":131063807,"subject_id":8156,"subject_name":"Обществознание","date":"01.03.2023","estimate_value_code":"5\/5","estimate_value_name":"5","estimate_type_code":"1058","estimate_type_name":"Работа на уроке","estimate_comment":"сверг режим, установил свою диктатуру, молодетс"}],"before":1,"current":1,"last":3,"next":2,"total_pages":3,"total_items":3},"validations":[],"messages":[],"debug":[]}
 ```
+
+## api/journal/lesson/list-by-education
+**Информация о уроках за период**
+
+Запрос
+```
+GET https://dnevnik2.petersburgedu.ru/api/journal/lesson/list-by-education?p_page=<p_page>&p_datetime_from=<p_datetime_from>&p_datetime_to=<p_datetime_to>&p_educations[]=<p_educations>
+p_page номер - страницы
+p_datetime_from - дата и время начала периода (DD.MM.YYYY HH:MM:SS)
+p_datetime_to - дата и время конца периода (DD.MM.YYYY HH:MM:SS)
+p_educations - айди ученика
+```
+Ответ
+```
+Возвращает json, там будут уроки, темы, оценки, время проведения, домашка на следущий урок и тд.
+```
