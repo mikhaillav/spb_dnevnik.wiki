@@ -7,7 +7,7 @@ const dnevnik2 = require('spb_dnevnik')
 let dnevnik = new dnevnik2
 ```
 
-#### dnevnik.login()
+#### login()
 ```js
 /**
  * Запрос на api/user/auth/login.
@@ -23,6 +23,7 @@ dnevnik.login(email, password).then(() => {
 //Важно: весь код должен быть выполнен внутри функции dnevnik.login, иначе будет ошибка авторизации 
 ```
 
+#### get_journal_institution_related_jurisdiction_list()
 ```js
 /**
  * Запрос на api/journal/institution/related-jurisdiction-list.
@@ -36,6 +37,7 @@ dnevnik.get_journal_institution_related_jurisdiction_list(p_page).then(() => {
 })
 ```
 
+#### get_journal_institution_related_institution_list()
 ```js
 /**
  * Запрос на api/journal/institution/related-institution-list.
@@ -49,6 +51,7 @@ dnevnik.get_journal_institution_related_institution_list(p_page, p_jurisdictions
 })
 ```
 
+#### get_journal_group_related_group_list()
 ```js
 /**
  * Запрос на api/journal/group/related-group-list.
@@ -63,6 +66,7 @@ dnevnik.get_journal_group_related_group_list(p_page, p_jurisdictions, p_institut
 })
 ```
 
+#### get_journal_person_related_person_list()
 ```js
 /**
  * Запрос на api/journal/person/related-person-list.
@@ -78,6 +82,7 @@ dnevnik.get_journal_person_related_person_list(p_page, p_jurisdictions, p_instit
 })
 ```
 
+#### get_journal_estimate_table()
 ```js
 /**
  * Запрос на api/journal/estimate/table.
@@ -94,6 +99,7 @@ dnevnik.get_journal_estimate_table(p_educations, p_date_from, p_date_to, p_limit
 })
 ```
 
+#### get_journal_lesson_list_by_education()
 ```js
 /**
  * Запрос на api/journal/lesson/list-by-education.
