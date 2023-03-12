@@ -78,7 +78,9 @@ p_groups - айди класса
 Возвращает json, там будет ФИО, айди ученика и другая полезная инфа.
 ```
 
-## api/journal/group/related-group-list - Информация про оценки за период
+## api/journal/group/related-group-list
+**Информация про оценки за период**
+
 Запрос
 ```
 GET https://dnevnik2.petersburgedu.ru/api/journal/estimate/table?p_educations[]=<p_educations>&p_date_from=<p_date_from>&p_date_to=<p_date_to>&p_limit=<p_limit>&p_page=<p_page>
