@@ -30,7 +30,7 @@ p_page - номер страницы
 ```
 Ответ
 ```json
-{"data":{"items":[{"id":15,"code":"15","name":"Приморский"}],"before":1,"current":1,"last":1,"next":1,"total_pages":1,"total_items":1},"validations":[],"messages":[],"debug":[]}
+Возвращает json, там будет айди района, его название.
 ```
 
 ## api/journal/institution/related-institution-list
@@ -44,7 +44,7 @@ p_jurisdictions - айди района
 ```
 Ответ
 ```
-Вернет json, в нем будет название школы, ее айди, номер района и тд
+Возвращает json, там будет название школы, ее айди, номер района и тд.
 ```
 
 ## api/journal/group/related-group-list
@@ -59,7 +59,7 @@ p_institutions - айди школы
 ```
 Ответ
 ```
-{"data":{"items":[{"id":63319,"code":null,"name":"7 В"}],"before":1,"current":1,"last":1,"next":1,"total_pages":1,"total_items":1},"validations":[],"messages":[],"debug":[]}
+Возвращает json, там будет айди класса, его номер и буква.
 ```
 
 ## api/journal/person/related-person-list
@@ -75,7 +75,7 @@ p_groups - айди класса
 ```
 Ответ
 ```
-Возвращает json, там будет ФИО, айди ученика и другая полезная инфа.
+Возвращает json, там будет ФИО, айди ученика и тд.
 ```
 
 ## api/journal/group/related-group-list
@@ -92,7 +92,7 @@ p_page - номер страницы
 ```
 Ответ
 ```
-{"data":{"items":[{"id":2136245549,"education_id":130096,"lesson_id":131063807,"subject_id":8156,"subject_name":"Обществознание","date":"01.03.2023","estimate_value_code":"5\/5","estimate_value_name":"5","estimate_type_code":"1058","estimate_type_name":"Работа на уроке","estimate_comment":"сверг режим, установил свою диктатуру, молодетс"}],"before":1,"current":1,"last":3,"next":2,"total_pages":3,"total_items":3},"validations":[],"messages":[],"debug":[]}
+Возвращает json, там будут оценки за уроки, коментарии к оценкам, айди уроков и тд.
 ```
 
 ## api/journal/lesson/list-by-education
@@ -109,4 +109,18 @@ p_educations - айди ученика
 Ответ
 ```
 Возвращает json, там будут уроки, темы, оценки, время проведения, домашка на следущий урок и тд.
+```
+
+## api/journal/teacher/list
+**Информация об учителях**
+
+Запрос
+```
+GET https://dnevnik2.petersburgedu.ru/api/journal/teacher/list?p_page=<p_page>&p_educations[]=<p_educations>
+p_page - номер страницы
+p_educations - айди ученика
+```
+Ответ
+```
+Возвращает json, там будут имена учителей, что они ведут, их айди и тд.
 ```
