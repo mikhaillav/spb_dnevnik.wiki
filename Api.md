@@ -101,7 +101,7 @@ p_page - номер страницы
 Запрос
 ```
 GET https://dnevnik2.petersburgedu.ru/api/journal/lesson/list-by-education?p_page=<p_page>&p_datetime_from=<p_datetime_from>&p_datetime_to=<p_datetime_to>&p_educations[]=<p_educations>
-p_page номер - страницы
+p_page - номер страницы
 p_datetime_from - дата и время начала периода (DD.MM.YYYY HH:MM:SS)
 p_datetime_to - дата и время конца периода (DD.MM.YYYY HH:MM:SS)
 p_educations - айди ученика
