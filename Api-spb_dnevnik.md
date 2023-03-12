@@ -1,11 +1,13 @@
 **Возвращаемые значения описаны в [документации](https://github.com/mikhaillav/spb_dnevnik/wiki/Api) апи**
-
+***
+Начало работы
 ```js
 //импорт библиотеки
 const dnevnik2 = require('spb_dnevnik')
 let dnevnik = new dnevnik2
 ```
 
+dnevnik.login()
 ```js
 /**
  * Запрос на api/user/auth/login.
