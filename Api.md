@@ -77,3 +77,18 @@ p_groups - айди класса
 ```
 Возвращает json, там будет ФИО, айди ученика и другая полезная инфа.
 ```
+
+## api/journal/group/related-group-list - Информация про оценки за период
+Запрос
+```
+GET https://dnevnik2.petersburgedu.ru/api/journal/estimate/table?p_educations[]=<p_educations>&p_date_from=<p_date_from>&p_date_to=<p_date_to>&p_limit=<p_limit>&p_page=<p_page>
+p_educations - айди ученика
+p_date_from - дата и время начала периода (DD.MM.YYYY HH:MM:SS)
+p_date_to - дата и время конца периода (DD.MM.YYYY HH:MM:SS)
+p_limit - лимит оценок
+p_page - номер страницы
+```
+Ответ
+```
+{"data":{"items":[{"id":2136245549,"education_id":130096,"lesson_id":131063807,"subject_id":8156,"subject_name":"Обществознание","date":"01.03.2023","estimate_value_code":"5\/5","estimate_value_name":"5","estimate_type_code":"1058","estimate_type_name":"Работа на уроке","estimate_comment":"сверг режим, установил свою диктатуру, молодетс"}],"before":1,"current":1,"last":3,"next":2,"total_pages":3,"total_items":3},"validations":[],"messages":[],"debug":[]}
+```
