@@ -29,7 +29,7 @@ GET https://dnevnik2.petersburgedu.ru/api/journal/institution/related-jurisdicti
 p_page - номер страницы
 ```
 Ответ
-```json
+```
 Возвращает json, там будет айди района, его название.
 ```
 
