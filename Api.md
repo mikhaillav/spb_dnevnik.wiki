@@ -124,3 +124,16 @@ p_educations - айди ученика
 ```
 Возвращает json, там будут имена учителей, что они ведут, их айди и тд.
 ```
+
+## api/journal/teacher/list
+**Информация про ученика**
+
+Запрос
+```
+GET https://dnevnik2.petersburgedu.ru/api/journal/person/related-child-list?p_page=<p_page>
+p_page - номер страницы
+```
+Ответ
+```
+Возвращает json, там будет ФИО, айди ученика и тд.
+```
